@@ -1,34 +1,32 @@
-# WOODCRAFT Studio
+# WOODCRAFT Studio — Immersive Website
 
-A premium, responsive furniture brand website built with React, Vite and Three.js.
-
-## Included
-- Editorial-style homepage for a fictional furniture studio
-- Interactive 3D lounge chair with drag-to-rotate controls
-- Upholstery colour switching (oat, moss and clay)
-- Collection, studio philosophy, craft and contact sections
-- Responsive navigation and layouts
-- Public Sans, Big Shoulders Display and Noto Sans Tamil font packages
-
-## Requirements
-- Node.js 20 or newer
-- npm
+A React + Vite furniture brand website using the existing WOODCRAFT source as its base, refreshed with a colourful editorial art direction and cinematic scroll experience.
 
 ## Run locally
-```bash
-npm install
-npm run dev
-```
 
-Open the local URL shown by Vite (usually http://localhost:5173).
+1. Install Node.js (LTS).
+2. Open this folder in VS Code.
+3. Open the terminal in this folder and run:
 
-## Production build
-```bash
-npm run build
-npm run preview
-```
+   ```bash
+   npm install
+   npm run dev
+   ```
+
+4. Open the local URL printed by Vite (normally http://localhost:5173).
+
+## Included features
+
+- Big Shoulders Display typography with DM Sans and Cormorant Garamond pairing.
+- Fixed header with left brand, centered navigation and right action button.
+- Animated opening screen and custom desktop cursor (native cursor remains on touch devices).
+- Directional scroll reveals, image movement, a letter-shaped portal transition and a moving typography band.
+- Interactive Three.js furniture viewer with drag-to-rotate and upholstery colour swatches.
+- Furniture collection, craft story, values, contact form and closing statement.
+- Responsive layouts and a non-WebGL visual fallback for unsupported devices.
 
 ## Notes
-- The 3D chair is built from Three.js geometry; no external 3D model is required.
-- Furniture photography is loaded from Unsplash, so an internet connection is needed for those images.
-- This is a fictional portfolio/client concept. Replace brand details, pricing, email and photography before presenting it as a real business website.
+
+- Product photography and Google Fonts are loaded from their public URLs, so an internet connection is needed for those assets.
+- The contact form opens the visitor's email application using `mailto:`; it does not send data to a server.
+- Product prices and product descriptions are sample presentation content and should be confirmed by the business before publication.
